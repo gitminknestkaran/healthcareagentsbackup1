@@ -1,0 +1,82 @@
+<template>
+    <section class="claims-container">
+
+        <!-- Header -->
+        <div class="header">
+            <h1>Claims Filing Guide</h1>
+            <p class="subtitle">
+                Step-by-step process for health insurance claims
+            </p>
+
+            <!-- Toggle Buttons -->
+            <div class="toggle-buttons">
+                <button
+                    class={cashlessBtnClass}
+                    data-type="cashless"
+                    onclick={handleToggle}>
+                    Cashless Claims
+                </button>
+                <button
+                    class={reimbursementBtnClass}
+                    data-type="reimbursement"
+                    onclick={handleToggle}>
+                    Reimbursement Claims
+                </button>
+            </div>
+        </div>
+
+        <!-- Section Title -->
+        <div class="section-title">
+            <span class="dot"></span>
+            <h2>{activeTitle}</h2>
+        </div>
+
+        <!-- Steps -->
+        <div class="steps">
+            <template for:each={steps} for:item="step">
+                <div
+                    key={step.id}
+                    class="step-card"
+                    data-id={step.id}
+                    onclick={toggleStep}>
+
+                    <div class="step-header">
+                        <div class="step-number">{step.id}</div>
+                        <div class="step-title">{step.title}</div>
+                        <div class="chevron">{step.icon}</div>
+                    </div>
+
+                    <template if:true={step.open}>
+                        <div class="step-body">
+                            {step.description}
+                        </div>
+                    </template>
+                </div>
+            </template>
+        </div>
+
+        <!-- Info Cards -->
+        <div class="info-cards">
+            <div class="info-card">
+                <h3>⏱ Important Timelines</h3>
+                <ul>
+                    <li>Claim submission: 7–30 days from discharge</li>
+                    <li>Document clarification: Within 15–30 days</li>
+                    <li>Claim approval: Within 30–45 days</li>
+                    <li>Payment settlement: Within 7–10 days</li>
+                </ul>
+            </div>
+
+            <div class="info-card">
+                <h3>✅ Pro Tips for Claim Success</h3>
+                <ul>
+                    <li>Keep copies of all documents</li>
+                    <li>Submit claims within timelines</li>
+                    <li>Verify hospital network status</li>
+                    <li>Ensure documents are legible</li>
+                </ul>
+            </div>
+        </div>
+
+    </section>
+</template>

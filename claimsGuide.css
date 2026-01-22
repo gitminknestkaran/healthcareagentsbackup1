@@ -1,0 +1,154 @@
+.claims-container {
+    min-height: 100vh;
+    padding: 80px 24px;
+    background: radial-gradient(circle at top, #0e1b33, #070d1f 70%);
+    color: #cbd5e1;
+}
+
+/* ================= HEADER ================= */
+.header {
+    text-align: center;
+    margin-bottom: 48px;
+}
+
+.header h1 {
+    font-size: 42px;
+    color: #6ae3ff;
+    text-shadow: 0 0 20px rgba(106, 227, 255, 0.4);
+}
+
+.subtitle {
+    margin-top: 8px;
+    font-size: 15px;
+    opacity: 0.85;
+}
+
+/* ================= TOGGLE ================= */
+.toggle-buttons {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+}
+
+.toggle-btn {
+    padding: 10px 20px;
+    border-radius: 6px;
+    background: transparent;
+    border: 1px solid rgba(106, 227, 255, 0.4);
+    color: #6ae3ff;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.toggle-btn.active {
+    background: linear-gradient(90deg, #35d4ff, #3f7cff);
+    color: #04131f;
+    box-shadow: 0 0 18px rgba(106, 227, 255, 0.6);
+}
+
+/* ================= SECTION TITLE ================= */
+.section-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    max-width: 760px;
+    margin: 0 auto 24px;
+}
+
+.section-title h2 {
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.dot {
+    width: 8px;
+    height: 8px;
+    background: #6ae3ff;
+    border-radius: 50%;
+}
+
+/* ================= STEPS ================= */
+.steps {
+    max-width: 760px;
+    margin: auto;
+}
+
+.step-card {
+    background: linear-gradient(180deg, rgba(15, 30, 60, 0.9), rgba(10, 18, 40, 0.9));
+    border: 1px solid rgba(90, 215, 255, 0.25);
+    border-radius: 10px;
+    margin-bottom: 14px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.step-card:hover {
+    box-shadow: 0 0 18px rgba(90, 215, 255, 0.25);
+}
+
+.step-header {
+    padding: 18px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.step-number {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: linear-gradient(90deg, #35d4ff, #3f7cff);
+    color: #04131f;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+}
+
+.step-title {
+    flex: 1;
+    font-size: 14px;
+}
+
+.chevron {
+    font-size: 14px;
+    color: #6ae3ff;
+}
+
+.step-body {
+    padding: 0 18px 18px;
+    font-size: 13px;
+    line-height: 1.6;
+    opacity: 0.9;
+}
+
+/* ================= INFO CARDS ================= */
+.info-cards {
+    max-width: 760px;
+    margin: 48px auto 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 18px;
+}
+
+.info-card {
+    background: linear-gradient(180deg, rgba(15, 30, 60, 0.9), rgba(10, 18, 40, 0.9));
+    border: 1px solid rgba(90, 215, 255, 0.25);
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.info-card h3 {
+    color: #6ae3ff;
+    margin-bottom: 12px;
+}
+
+.info-card ul {
+    padding-left: 18px;
+    font-size: 13px;
+}
+
+.info-card li {
+    margin-bottom: 6px;
+}
